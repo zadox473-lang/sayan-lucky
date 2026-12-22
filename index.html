@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sayan &amp; Lucky | Happy 5th Anniversary</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Dancing+Script:wght@600&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--r:#ff1f3d;--bg:#070203;--t:#f8eeee;--glow:0 0 8px #ff1f3d,0 0 28px #ff1f3d99}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:radial-gradient(circle at 80% 10%,#3a050d,transparent 45%),var(--bg);color:var(--t);font:300 16px/1.7 Outfit,sans-serif;overflow-x:hidden;text-align:center}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:30px}em{color:var(--r)}
+.s{font-family:'Dancing Script',cursive}
+nav{position:fixed;top:10px;left:50%;transform:translateX(-50%);width:94%;max-width:900px;display:flex;justify-content:space-around;border:1px solid #ff1f3d66;border-radius:40px;background:#0a0203cc;backdrop-filter:blur(8px);padding:10px;z-index:5}
+nav a{color:var(--t);text-decoration:none;font-size:14px}
+section{padding:90px 20px;max-width:1100px;margin:auto}
+#home{min-height:100vh;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px}
+.intro{flex:1 1 320px;animation:fade 2s both}h1{font-size:clamp(2.8rem,10vw,5rem);text-shadow:0 0 25px #ff1f3d55}
+#type{min-height:3.4em;font-size:1.15rem;margin:18px}
+.btn{display:inline-block;border:1px solid var(--r);background:var(--r);color:#fff;padding:12px 28px;border-radius:30px;font:500 1rem Outfit;cursor:pointer;box-shadow:var(--glow);text-decoration:none}
+.hero{flex:1 1 280px;max-width:420px;position:relative;animation:fade 2.5s .4s both}
+.hero img{width:100%;display:block;border-radius:50% 50% 24px 24px;border:2px solid var(--r);box-shadow:var(--glow)}
+.hero b{position:absolute;bottom:-20px;right:0;font-size:2rem;text-shadow:var(--glow)}
+@keyframes fade{from{opacity:0;filter:blur(14px);transform:scale(.94)}}
+.rv{opacity:0;transform:translateY(60px) rotate(-2deg);transition:1s}.rv.in{opacity:1;transform:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.ph{background:linear-gradient(135deg,#5a0815,#140205);object-fit:cover;width:100%}
+.block{cursor:pointer;background:#f6e9e6;color:#250509;padding:10px 10px 14px;border:0;font:600 1.3rem 'Dancing Script';transition:.4s}
+.block:hover{box-shadow:var(--glow);transform:scale(1.04)}.block img{height:240px;display:block}
+.flip{height:200px;perspective:900px;cursor:pointer;background:none;border:0;color:inherit;font:inherit}
+.flip div{position:relative;height:100%;transform-style:preserve-3d;transition:.8s}.flip.on div{transform:rotateY(180deg)}
+.flip span{position:absolute;inset:0;display:grid;place-content:center;padding:20px;border:1px solid var(--r);border-radius:20px;backface-visibility:hidden;background:#19040a;font:600 1.6rem 'Dancing Script'}
+.flip span+span{transform:rotateY(180deg);background:#a8091f;font:300 1.05rem Outfit}
+.mem{height:65vh;overflow:hidden;position:relative;border-radius:20px;margin-bottom:24px}
+.mem img{position:absolute;top:-15%;height:130%;transition:scale .8s}.mem:hover img{scale:1.1}
+.env{position:relative;width:min(320px,90%);height:200px;margin:200px auto 30px;cursor:pointer;border:0;background:#8d0719;perspective:800px}
+.env i{position:absolute;inset:0;clip-path:polygon(0 0,50% 55%,100% 0);background:#c20d27;transform-origin:top;transition:.6s;z-index:3}
+.env .paper{position:absolute;left:5%;right:5%;bottom:5px;height:180px;background:#fff4ef;color:#3b0a12;padding:14px;font:600 1.2rem/1.4 'Dancing Script';transition:.9s .5s;z-index:1}
+.env u{position:absolute;inset:0;background:#a50b22;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2}
+.env.open i{transform:rotateX(180deg);z-index:0}.env.open .paper{transform:translateY(-175px)}
+.heart{font-size:9rem;line-height:1.2;color:var(--r);text-shadow:var(--glow);animation:beat 1.2s infinite}
+@keyframes beat{15%{transform:scale(1.15)}30%{transform:scale(1)}}
+dialog{margin:auto;width:min(480px,92%);max-height:90vh;background:#14030a;color:var(--t);border:1px solid var(--r);border-radius:24px;box-shadow:var(--glow);padding:18px;text-align:center}
+dialog[open]{animation:pop .7s cubic-bezier(.2,1.3,.4,1)}dialog::backdrop{background:#000d}
+@keyframes pop{from{opacity:0;transform:scale(.3) rotateY(90deg)}}
+dialog img{max-height:45vh;border-radius:14px}dialog p{margin:12px 0 18px}
+.fall{position:fixed;top:-30px;color:var(--r);pointer-events:none;z-index:20;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+nav{max-width:1200px;justify-content:space-between;align-items:center;box-shadow:0 0 18px #ff1f3d33}
+nav a{padding:7px 14px;border-radius:30px;border:1px solid transparent}
+nav a:hover,nav .on{border-color:var(--r);box-shadow:var(--glow)}
+.logo{font:600 1.4rem 'Dancing Script'}
+#home{max-width:1400px;position:relative;flex-wrap:nowrap;gap:0;text-align:left;padding:100px 5% 90px}
+.intro{flex:1;z-index:2}.tag{letter-spacing:.3em;font-size:11px}
+h1{font-size:clamp(2.8rem,6.6vw,6rem);white-space:nowrap}
+.title{position:relative;display:inline-block;margin:14px 0 28px}
+.title svg{position:absolute;left:-8%;top:20%;width:116%;height:95%;overflow:visible;pointer-events:none}
+.neon{fill:none;stroke:#ff3650;stroke-width:3;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 5px #ff1f3d) drop-shadow(0 0 16px #ff1f3d);stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.5s .6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ghost{background:transparent;box-shadow:none;border-color:#fff6;margin-left:10px}
+.art{flex:1;position:relative;height:min(75vh,620px);animation:fade 2s .3s both}
+.art>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.art>.front{z-index:2;pointer-events:none}
+#couple{position:absolute;z-index:1;bottom:0;left:12%;width:70%;height:92%;object-fit:cover;object-position:top;filter:brightness(.82) contrast(1.08) drop-shadow(-4px 0 10px #ff1f3d);-webkit-mask:radial-gradient(ellipse 52% 58% at 50% 45%,#000 70%,transparent);mask:radial-gradient(ellipse 52% 58% at 50% 45%,#000 70%,transparent)}
+#couple.cut{object-fit:contain;object-position:bottom;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.note{position:absolute;right:0;top:4%;font:600 1.8rem/1.2 'Dancing Script';transform:rotate(-10deg);z-index:3}
+.polaroid{position:absolute;z-index:3;right:0;bottom:8%;width:140px;background:#f3e4e2;color:#200;padding:8px;font:600 1.3rem 'Dancing Script';text-align:center;transform:rotate(9deg);animation:float 4s ease-in-out infinite}
+.polaroid img{width:100%;height:140px;object-fit:cover;display:block;filter:grayscale(1) brightness(.6)}
+@keyframes float{50%{translate:0 -12px}}
+.rose{position:absolute;left:0;bottom:0;width:min(200px,28vw);mix-blend-mode:screen;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
+.scroll{position:absolute;bottom:14px;left:50%;translate:-50%;color:var(--t);text-decoration:none;font-size:13px;text-align:center;animation:float 2s infinite}
+#journey{border:1px solid #ff1f3d88;border-radius:30px;box-shadow:0 -6px 30px #ff1f3d44,inset 0 0 40px #ff1f3d18;text-align:center}
+#journey h2{margin-bottom:5px}#journey>p{margin-bottom:30px}
+.inf{font-size:5rem;line-height:1;color:var(--r);text-shadow:var(--glow)}
+.mem{cursor:pointer;box-shadow:0 0 22px #ff1f3d55;border:1px solid #ff1f3d88}
+@media(max-width:800px){#home{flex-direction:column;text-align:center}h1{font-size:12vw}.art{width:100%;flex:none;height:460px;margin-top:20px}.tag{letter-spacing:.08em}.rose,.scroll{display:none}.polaroid{width:100px}.polaroid img{height:95px}.logo,nav .love{display:none}nav a{padding:5px 8px}}
+</style></head><body>
+<nav><a class="logo" href="#home">♡ 5 Years <em>Together</em></a><a class="on" href="#home">⌂ Home</a><a href="#journey">▣ Our Journey</a><a href="#memories">♡ Memories</a><a href="#forever">∞ Forever</a><a class="love on" href="#letter">I Love You ♡</a></nav>
+
+<section id="home">
+<div class="intro"><p class="tag">5 YEARS • COUNTLESS MEMORIES • <em>FOREVER TOGETHER</em></p>
+<div class="title"><h1>Happy <em>5th ♡</em><br><i>Anniversary</i></h1><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="neon" pathLength="1" d="M8 45C-12 85 20 102 60 90S100 70 104 55"/></svg></div>
+<p id="type"></p><p>Five years of love, laughter, and endless support.<br>And I’m so grateful to have you by my side... always.</p><br>
+<a class="btn" href="#journey">♥ Our Journey →</a><a class="btn ghost" href="#memories">▷ Watch Memories</a></div>
+<div class="art"><svg viewBox="0 0 500 600"><path class="neon" pathLength="1" d="M250 190C210 60 40 80 60 220C75 330 200 400 250 450C330 390 450 320 462 210C475 80 290 60 250 190Z"/></svg>
+<img id="couple" class="cut" src="couple.png" alt="Sayan and Lucky" onerror="this.onerror=null;this.className='';this.src='hero.jpg'">
+<svg class="front" viewBox="0 0 500 600"><path class="neon" pathLength="1" d="M520 330C330 380 20 420 25 490S300 500 500 400"/><path class="neon" pathLength="1" d="M490 390C380 470 180 560 -60 560"/></svg>
+<div class="note">You &amp; Me<br>Always.. ♡</div><div class="polaroid"><img src="memory1.jpg" alt="" onerror="this.onerror=null;this.src='hero.jpg'">5 Years ♡</div></div>
+<img class="rose" src="rose.jpg" alt=""><a class="scroll" href="#journey">🖱<br>Scroll Down</a></section>
+
+<section id="journey"><h2>Our <em>Journey ♡</em></h2><p>A beautiful journey of 5 years...</p><div class="grid" id="blocks"></div><p class="inf">∞</p></section>
+
+<section><h2>Things I <em>love</em></h2><p>Tap a card</p><div class="grid">
+<button class="flip rv"><div><span>Your smile ♡</span><span>It makes my ordinary days feel extraordinary.</span></div></button>
+<button class="flip rv"><div><span>Your laugh ♡</span><span>My favourite sound, every single time.</span></div></button>
+<button class="flip rv"><div><span>Your support ♡</span><span>You stayed by my side, always.</span></div></button>
+</div></section>
+
+<section id="memories"><h2>Our <em>Memories</em></h2><p>Tap a photo</p><div class="mem rv"><img class="ph" src="memory1.jpg" alt="Memory 1"></div><div class="mem rv"><img class="ph" src="memory2.jpg" alt="Memory 2"></div><div class="mem rv"><img class="ph" src="memory3.jpg" alt="Memory 3"></div><div class="mem rv"><img class="ph" src="memory4.jpg" alt="Memory 4"></div><div class="mem rv"><img class="ph" src="memory5.jpg" alt="Memory 5"></div></section>
+
+<section id="letter"><h2>A letter for <em>you</em></h2><p>Tap the envelope</p>
+<button class="env" aria-label="Open letter"><span class="paper">Lucky,<br>thank you for five beautiful years. I would choose you again, today and every day.<br>Yours, Sayan ♡</span><u></u><i></i></button></section>
+
+<section id="forever"><div class="heart">♥</div><h2>Forever <em>to go</em> ∞</h2><button class="btn" id="gift">🎁 Open your surprise</button></section>
+
+<dialog id="d"><img class="ph" id="di" alt=""><h3 id="dh"></h3><p id="dp"></p><button class="btn" onclick="d.close()">Close ♡</button></dialog>
+
+<script>
+const $=s=>document.querySelectorAll(s);
+const story=[
+["Where Our Forever Began ♡","Every love story has a beginning, but ours became my favourite chapter. What started as two hearts meeting turned into something I never want to lose. Looking back, I'd choose that very first moment all over again, just to find you."],
+["You're My Favourite Kind of Happiness","Among millions of people, you're the one who makes my ordinary days feel extraordinary. Your smile, your silly little habits, your laughter and even your smallest gestures mean more to me than words could ever explain."],
+["A Thousand Memories, One Beautiful Love","From random selfies to endless laughter, from little arguments to the sweetest moments, every memory has a special place in my heart. It's never been about having perfect days, it's always been about having you by my side."],
+["Five Years Down, Forever To Go ∞","Five beautiful years, countless unforgettable memories and a love that keeps growing stronger. If I could make one wish, it would be to relive every moment with you and create a million more. This isn't the end of our story, it's just another beautiful chapter."]];
+story.forEach(([h,p],i)=>{const b=document.createElement('button');b.className='block rv';b.innerHTML=`<img class="ph" src="photo${i+1}.jpg" alt="">${h}`;
+b.onclick=()=>{di.src=`photo${i+1}.jpg`;di.style.display='';dh.textContent=h;dp.textContent=p;d.showModal()};blocks.append(b)});
+di.onerror=()=>di.style.display='none';
+const msg="To the one who makes my life brighter... ♡";let n=0;
+setTimeout(function t(){type.textContent=msg.slice(0,++n);if(n<msg.length)setTimeout(t,70)},1200);
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')));$('.rv').forEach(e=>io.observe(e));
+addEventListener('scroll',()=>$('.mem img').forEach(m=>{const r=m.parentNode.getBoundingClientRect();m.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-.1}px)`}),{passive:true});
+$('.flip').forEach(c=>c.onclick=()=>c.classList.toggle('on'));
+document.querySelector('.env').onclick=e=>e.currentTarget.classList.toggle('open');
+function rain(k,box){for(let i=0;i<k;i++){const s=document.createElement('span');s.className='fall';s.textContent=['♥','✦','●','🌹'][i%4];
+s.style.cssText=`left:${Math.random()*100}vw;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*2}s;color:hsl(${340+Math.random()*40},100%,60%)`;box.append(s);setTimeout(()=>s.remove(),9500)}}
+setInterval(()=>rain(1,document.body),900);
+gift.onclick=()=>{di.style.display='none';dh.textContent='Happy 5th Anniversary, Lucky 💍';dp.textContent='My surprise for you: a promise. More selfies, more silly fights, more laughter, and me by your side for all the years to come. I love you. — Sayan';d.showModal();rain(120,d)};
+
+$('.mem').forEach((m,i)=>m.onclick=()=>{di.src=m.firstChild.src;di.style.display='';dh.textContent='Memory '+(i+1)+' ♡';dp.textContent='';d.showModal()});
+$('a[href="#journey"],a[href="#memories"]').forEach(a=>a.addEventListener('click',()=>{const c=document.querySelectorAll(a.hash+' .rv');c.forEach(e=>e.classList.remove('in'));c.forEach((e,i)=>setTimeout(()=>e.classList.add('in'),500+i*200))}));
+</script></body></html>
