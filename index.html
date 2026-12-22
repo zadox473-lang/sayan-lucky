@@ -73,7 +73,31 @@ h1{font-size:clamp(2.8rem,6.6vw,6rem);white-space:nowrap}
 .inf{font-size:5rem;line-height:1;color:var(--r);text-shadow:var(--glow)}
 .mem{cursor:pointer;box-shadow:0 0 22px #ff1f3d55;border:1px solid #ff1f3d88}
 @media(max-width:800px){#home{flex-direction:column;text-align:center}h1{font-size:12vw}.art{width:100%;flex:none;height:460px;margin-top:20px}.tag{letter-spacing:.08em}.rose,.scroll{display:none}.polaroid{width:100px}.polaroid img{height:95px}.logo,nav .love{display:none}nav a{padding:5px 8px}}
-</style></head><body>
+
+#home{min-height:0}
+.art{height:620px}#couple.cut{left:0;width:100%;height:82%;filter:drop-shadow(0 0 3px #ff1f3d) drop-shadow(0 0 18px #ff1f3d)}
+.polaroid{bottom:-20px;right:-10px;width:120px}.polaroid img{height:110px}
+@media(max-width:1100px) and (orientation:portrait),(max-width:800px){#home{flex-direction:column;text-align:center;padding:90px 14px 40px}.intro{flex:none}h1{font-size:clamp(2.6rem,11vw,6.5rem)}#type,.intro>p{font-size:clamp(1rem,2.4vw,1.5rem)}.art{flex:none;width:100%;max-width:700px;height:min(115vw,780px);margin-top:30px}.note{top:0}.rose,.scroll{display:none}}
+#load{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:radial-gradient(#4a0612,#070203 70%);transition:1s}
+#load.go{opacity:0;transform:scale(1.4);visibility:hidden}
+#load h2{font-size:clamp(2.2rem,11vw,5rem);margin:0;text-shadow:var(--glow)}
+#load h2 span{display:inline-block;animation:drop .7s both}
+@keyframes drop{from{opacity:0;transform:translateY(-80px) rotate(90deg) scale(0)}}
+#load .heart{font-size:5rem}#open{animation:drop 1s 1.8s both}
+.float{position:fixed;bottom:-50px;z-index:1;pointer-events:none;opacity:.75;animation:up linear forwards}
+@keyframes up{50%{translate:35px 0;rotate:20deg}to{transform:translateY(-115vh)}}
+.pals{font-size:2.2rem;text-align:center;padding:10px}.pals span{display:inline-block;margin:0 10px;animation:hop 1.4s infinite}
+.pals span:nth-child(even){animation-delay:.5s}@keyframes hop{50%{transform:translateY(-16px) rotate(10deg)}}
+.love-line{font:600 clamp(1.5rem,5vw,2.4rem) 'Dancing Script';text-align:center;text-shadow:var(--glow);padding:0 16px}
+#memories{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 18px;text-align:center}
+#memories h2,#memories>p{grid-column:1/-1;margin:0}
+#memories .mem{height:auto;margin:0;padding:10px 10px 8px;background:#fff0f2;color:#4a0712;overflow:visible;font:600 1.4rem 'Dancing Script';opacity:0;transform:scale(.3) rotate(-15deg);transition:.8s cubic-bezier(.2,1.6,.4,1)}
+#memories .mem.in{opacity:1;transform:rotate(-3deg)}#memories .mem.in:nth-of-type(even){transform:rotate(3deg)}
+#memories .mem:last-child{grid-column:1/-1;width:60%;justify-self:center}
+#memories .mem img{position:static;display:block;width:100%;height:auto;aspect-ratio:4/5;transform:none!important;scale:1!important;border-radius:8px}
+#memories .mem::before{content:"🎀";position:absolute;top:-20px;left:50%;translate:-50%;font-size:1.8rem;animation:hop 1.6s infinite}
+#memories .mem:hover{scale:1.06}
+</style></head><body><div id="load"><div class="heart">♥</div><h2><span style="animation-delay:0.0s">S</span><span style="animation-delay:0.1s">A</span><span style="animation-delay:0.2s">Y</span><span style="animation-delay:0.3s">A</span><span style="animation-delay:0.4s">N</span><span style="animation-delay:0.5s">&nbsp;</span><span style="animation-delay:0.6s">x</span><span style="animation-delay:0.7s">&nbsp;</span><span style="animation-delay:0.8s">L</span><span style="animation-delay:0.9s">U</span><span style="animation-delay:1.0s">C</span><span style="animation-delay:1.1s">K</span><span style="animation-delay:1.2s">Y</span></h2><p>🐱 5 years of love 🐦</p><button class="btn" id="open">Tap to open 💌</button></div><audio id="song" src="melodyloops-preview-classic-inspiration-2m30s.mp3" loop preload="auto"></audio><button class="btn" id="snd" style="position:fixed;right:14px;bottom:14px;z-index:6;padding:8px 14px" aria-label="Music">🎵</button>
 <nav><a class="logo" href="#home">♡ 5 Years <em>Together</em></a><a class="on" href="#home">⌂ Home</a><a href="#journey">▣ Our Journey</a><a href="#memories">♡ Memories</a><a href="#forever">∞ Forever</a><a class="love on" href="#letter">I Love You ♡</a></nav>
 
 <section id="home">
@@ -82,12 +106,12 @@ h1{font-size:clamp(2.8rem,6.6vw,6rem);white-space:nowrap}
 <p id="type"></p><p>Five years of love, laughter, and endless support.<br>And I’m so grateful to have you by my side... always.</p><br>
 <a class="btn" href="#journey">♥ Our Journey →</a><a class="btn ghost" href="#memories">▷ Watch Memories</a></div>
 <div class="art"><svg viewBox="0 0 500 600"><path class="neon" pathLength="1" d="M250 190C210 60 40 80 60 220C75 330 200 400 250 450C330 390 450 320 462 210C475 80 290 60 250 190Z"/></svg>
-<img id="couple" class="cut" src="couple.png" alt="Sayan and Lucky" onerror="this.onerror=null;this.className='';this.src='hero.jpg'">
+<img id="couple" class="cut" src="couple-cut.png" alt="Sayan and Lucky" onerror="this.onerror=null;this.className='';this.src='hero.jpg'">
 <svg class="front" viewBox="0 0 500 600"><path class="neon" pathLength="1" d="M520 330C330 380 20 420 25 490S300 500 500 400"/><path class="neon" pathLength="1" d="M490 390C380 470 180 560 -60 560"/></svg>
 <div class="note">You &amp; Me<br>Always.. ♡</div><div class="polaroid"><img src="memory1.jpg" alt="" onerror="this.onerror=null;this.src='hero.jpg'">5 Years ♡</div></div>
 <img class="rose" src="rose.jpg" alt=""><a class="scroll" href="#journey">🖱<br>Scroll Down</a></section>
 
-<section id="journey"><h2>Our <em>Journey ♡</em></h2><p>A beautiful journey of 5 years...</p><div class="grid" id="blocks"></div><p class="inf">∞</p></section>
+<div class="pals"><span>🐱</span><span>💕</span><span>🐦</span><span>🌹</span><span>🐈</span><span>💌</span></div><p class="love-line">Two hearts, one story, a lifetime of us 🥰</p><section id="journey"><h2>Our <em>Journey ♡</em></h2><p>A beautiful journey of 5 years...</p><div class="grid" id="blocks"></div><p class="inf">∞</p></section>
 
 <section><h2>Things I <em>love</em></h2><p>Tap a card</p><div class="grid">
 <button class="flip rv"><div><span>Your smile ♡</span><span>It makes my ordinary days feel extraordinary.</span></div></button>
@@ -95,9 +119,9 @@ h1{font-size:clamp(2.8rem,6.6vw,6rem);white-space:nowrap}
 <button class="flip rv"><div><span>Your support ♡</span><span>You stayed by my side, always.</span></div></button>
 </div></section>
 
-<section id="memories"><h2>Our <em>Memories</em></h2><p>Tap a photo</p><div class="mem rv"><img class="ph" src="memory1.jpg" alt="Memory 1"></div><div class="mem rv"><img class="ph" src="memory2.jpg" alt="Memory 2"></div><div class="mem rv"><img class="ph" src="memory3.jpg" alt="Memory 3"></div><div class="mem rv"><img class="ph" src="memory4.jpg" alt="Memory 4"></div><div class="mem rv"><img class="ph" src="memory5.jpg" alt="Memory 5"></div></section>
+<div class="pals"><span>🐥</span><span>💖</span><span>😻</span><span>🕊️</span><span>💞</span></div><p class="love-line">You are my today and all of my tomorrows 💗</p><section id="memories"><h2>Our <em>Memories</em></h2><p>Tap a photo</p><div class="mem rv"><img class="ph" src="memory1.jpg" alt="Memory 1">Cutest us 🐱</div><div class="mem rv"><img class="ph" src="memory2.jpg" alt="Memory 2">My happy place 💕</div><div class="mem rv"><img class="ph" src="memory3.jpg" alt="Memory 3">Silly together 🐥</div><div class="mem rv"><img class="ph" src="memory4.jpg" alt="Memory 4">Forever mood 😻</div><div class="mem rv"><img class="ph" src="memory5.jpg" alt="Memory 5">Always you ∞</div></section>
 
-<section id="letter"><h2>A letter for <em>you</em></h2><p>Tap the envelope</p>
+<div class="pals"><span>😽</span><span>💐</span><span>🐤</span><span>💘</span><span>🐾</span></div><section id="letter"><h2>A letter for <em>you</em></h2><p>Tap the envelope</p>
 <button class="env" aria-label="Open letter"><span class="paper">Lucky,<br>thank you for five beautiful years. I would choose you again, today and every day.<br>Yours, Sayan ♡</span><u></u><i></i></button></section>
 
 <section id="forever"><div class="heart">♥</div><h2>Forever <em>to go</em> ∞</h2><button class="btn" id="gift">🎁 Open your surprise</button></section>
@@ -127,4 +151,9 @@ gift.onclick=()=>{di.style.display='none';dh.textContent='Happy 5th Anniversary,
 
 $('.mem').forEach((m,i)=>m.onclick=()=>{di.src=m.firstChild.src;di.style.display='';dh.textContent='Memory '+(i+1)+' ♡';dp.textContent='';d.showModal()});
 $('a[href="#journey"],a[href="#memories"]').forEach(a=>a.addEventListener('click',()=>{const c=document.querySelectorAll(a.hash+' .rv');c.forEach(e=>e.classList.remove('in'));c.forEach((e,i)=>setTimeout(()=>e.classList.add('in'),500+i*200))}));
+
+const tune=()=>song.play().catch(()=>{});
+document.getElementById("open").onclick=()=>{tune();load.classList.add('go');document.querySelectorAll('.neon,.intro,.art').forEach(e=>{e.style.animationName='none';e.getBoundingClientRect();e.style.animationName=''})};
+snd.onclick=()=>song.paused?tune():song.pause();tune();
+setInterval(()=>{const s=document.createElement('span');s.className='float';const a=['💗','🐱','🐦','💕','🌸','✨','😻','💌'];s.textContent=a[Math.random()*a.length|0];s.style.cssText=`left:${Math.random()*95}vw;font-size:${16+Math.random()*22}px;animation-duration:${6+Math.random()*6}s`;document.body.append(s);setTimeout(()=>s.remove(),12000)},600);
 </script></body></html>
